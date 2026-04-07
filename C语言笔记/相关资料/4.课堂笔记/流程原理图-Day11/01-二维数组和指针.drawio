@@ -1,0 +1,175 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.5 Chrome/126.0.6478.183 Electron/31.3.0 Safari/537.36" version="24.7.5">
+  <diagram name="第 1 页" id="qpqlXZ7qTBaQn4-NNTyK">
+    <mxGraphModel dx="2769" dy="797" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-1" value="&lt;div style=&quot;color: #000000;background-color: #ffffff;font-family: Consolas, &#39;Courier New&#39;, monospace;font-weight: normal;font-size: 16px;line-height: 22px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp;   &lt;/span&gt;&lt;span style=&quot;color: #008000;&quot;&gt;// 定义二维数组&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #0000ff;&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;nums&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;3&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;][&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;4&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;] = {&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; {&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;10&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;20&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;30&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;40&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;},&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; {&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;100&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;200&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;300&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;400&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;},&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; {&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;1000&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;2000&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;3000&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;400&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;}};&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;align=left;" parent="1" vertex="1">
+          <mxGeometry x="-340" y="175" width="410" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-54" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="450" y="158" width="565" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9AC7BF;" parent="xKbdHlKEHYdk2l3Ilaf0-54" vertex="1">
+          <mxGeometry width="565" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-18" value="" style="group;fillColor=#A9C4EB;" parent="xKbdHlKEHYdk2l3Ilaf0-54" vertex="1" connectable="0">
+          <mxGeometry x="85" y="30" width="450" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFF99;" parent="xKbdHlKEHYdk2l3Ilaf0-18" vertex="1">
+          <mxGeometry width="450" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-7" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-18" vertex="1" connectable="0">
+          <mxGeometry x="20" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-5" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[0][0]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-7" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-6" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;10&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-7" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-9" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-18" vertex="1" connectable="0">
+          <mxGeometry x="127" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-10" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[0][1]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-9" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-11" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;20&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-9" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-12" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-18" vertex="1" connectable="0">
+          <mxGeometry x="233" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-13" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[0][2]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-12" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-14" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;30&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-12" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-15" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-18" vertex="1" connectable="0">
+          <mxGeometry x="340" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-16" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[0][3]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-15" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-17" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;40&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-15" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-19" value="" style="group" parent="xKbdHlKEHYdk2l3Ilaf0-54" vertex="1" connectable="0">
+          <mxGeometry x="85" y="190" width="450" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-20" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFF99;" parent="xKbdHlKEHYdk2l3Ilaf0-19" vertex="1">
+          <mxGeometry width="450" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-21" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-19" vertex="1" connectable="0">
+          <mxGeometry x="20" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-22" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[1][0]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-21" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-23" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;100&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-21" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-24" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-19" vertex="1" connectable="0">
+          <mxGeometry x="127" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-25" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[1][1]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-24" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-26" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;200&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-24" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-27" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-19" vertex="1" connectable="0">
+          <mxGeometry x="233" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-28" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[1][2]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-27" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-29" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;300&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-27" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-30" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-19" vertex="1" connectable="0">
+          <mxGeometry x="340" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-31" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[1][3]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-30" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-32" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;400&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-30" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-33" value="" style="group" parent="xKbdHlKEHYdk2l3Ilaf0-54" vertex="1" connectable="0">
+          <mxGeometry x="85" y="350" width="450" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-34" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFF99;" parent="xKbdHlKEHYdk2l3Ilaf0-33" vertex="1">
+          <mxGeometry width="450" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-35" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-33" vertex="1" connectable="0">
+          <mxGeometry x="20" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-36" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[2][0]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-35" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-37" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;1000&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-35" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-38" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-33" vertex="1" connectable="0">
+          <mxGeometry x="127" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-39" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[2][1]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-38" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-40" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;2000&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-38" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-41" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-33" vertex="1" connectable="0">
+          <mxGeometry x="233" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-42" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[2][2]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-41" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-43" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;3000&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-41" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-44" value="" style="group;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-33" vertex="1" connectable="0">
+          <mxGeometry x="340" y="20" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-45" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 14px;&quot;&gt;nums[2][3]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-44" vertex="1">
+          <mxGeometry width="90" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-46" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 18px;&quot;&gt;4000&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6666;" parent="xKbdHlKEHYdk2l3Ilaf0-44" vertex="1">
+          <mxGeometry y="36" width="90" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-51" value="&lt;font color=&quot;#b5739d&quot; style=&quot;font-size: 36px;&quot;&gt;0&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="xKbdHlKEHYdk2l3Ilaf0-54" vertex="1">
+          <mxGeometry x="10" y="80" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-52" value="&lt;font color=&quot;#b5739d&quot; style=&quot;font-size: 36px;&quot;&gt;1&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="xKbdHlKEHYdk2l3Ilaf0-54" vertex="1">
+          <mxGeometry x="10" y="240" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-53" value="&lt;font color=&quot;#b5739d&quot; style=&quot;font-size: 36px;&quot;&gt;2&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="xKbdHlKEHYdk2l3Ilaf0-54" vertex="1">
+          <mxGeometry x="10" y="400" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-55" value="实现如下需求：&#xa;   ① 定义指针，将 nums 赋值给该指针&#xa;   ② 定义指针，将 &amp;nums 赋值给该指针&#xa;   ③ 定义指针，将 nums[1] 赋值给该指针&#xa;   ④ 定义指针，将 &amp;nums[1] 赋值给该指针&#xa;   ⑤ 定义指针，将 &amp;nums[1][1] 赋值给该指针" style="text;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="-340" y="20" width="410" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-57" value="&lt;div&gt;&lt;span style=&quot;font-size: 16px; background-color: initial;&quot;&gt;int (*p1)[4]&lt;/span&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="200" width="190" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-60" value="&lt;div style=&quot;color: #000000;background-color: #ffffff;font-family: Consolas, &#39;Courier New&#39;, monospace;font-weight: normal;font-size: 16px;line-height: 22px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #008000;&quot;&gt;    &lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #008000;&quot;&gt;    // ① 定义指针，将 nums 赋值给该指针&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #0000ff;&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt; (*&lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;p1&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;)[&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;4&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;] = &lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;nums&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;;&lt;/span&gt;&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #008000;&quot;&gt;// ② 定义指针，将 &amp;amp;nums 赋值给该指针&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #0000ff;&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt; (*&lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;p2&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;)[&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;3&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;][&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;4&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;] = &amp;amp;&lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;nums&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #008000;&quot;&gt;// ③ 定义指针，将 nums[1] 赋值给该指针&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #0000ff;&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt; *&lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;p3&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt; = &lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;nums&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;];&lt;/span&gt;&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #008000;&quot;&gt;// ④ 定义指针，将 &amp;amp;nums[1] 赋值给该指针&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #0000ff;&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt; (*&lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;p4&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;)[&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;4&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;] = &amp;amp;&lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;nums&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;];&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #008000;&quot;&gt;// ⑤ 定义指针，将 &amp;amp;nums[1][1] 赋值给该指针&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #0000ff;&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt; *&lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;p5&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt; = &amp;amp;&lt;/span&gt;&lt;span style=&quot;color: #1f377f;&quot;&gt;nums&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;][&lt;/span&gt;&lt;span style=&quot;color: #098658;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color: #000000;&quot;&gt;];&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="-340" y="335" width="410" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-61" value="&lt;div&gt;&lt;span style=&quot;font-size: 16px; background-color: initial;&quot;&gt;int (*p2)[3][4]&lt;/span&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="161" y="280" width="190" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-62" value="&lt;div&gt;&lt;span style=&quot;font-size: 16px; background-color: initial;&quot;&gt;int *p3&lt;/span&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="354" width="190" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-63" value="&lt;div&gt;&lt;span style=&quot;font-size: 16px; background-color: initial;&quot;&gt;int (*p4)[4]&lt;/span&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="430" width="190" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xKbdHlKEHYdk2l3Ilaf0-64" value="&lt;div&gt;&lt;span style=&quot;font-size: 16px; background-color: initial;&quot;&gt;int *p5&lt;/span&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="161" y="510" width="190" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
