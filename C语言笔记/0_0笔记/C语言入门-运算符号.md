@@ -16,7 +16,7 @@
 
 
 
-![](assets/sizeof计算过程.png)
+![](https://img2024.cnblogs.com/blog/3780428/202604/3780428-20260426144700873-578028919.png)
 
 返回结果：	size:4:	arr_size:36
 
